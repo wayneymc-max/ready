@@ -1824,18 +1824,6 @@
     "highFodmapServing": null
   },
   {
-    "id": 412,
-    "name": "Dessert wines",
-    "slug": "dessert-wines",
-    "category": "drinks",
-    "overallFodmapLevel": "high",
-    "description": "Normal servings of this food contain high FODMAP levels. For example sherry, port and madeira. Brand, fermentation, mixers and serving volume differ; check any added juice or sweetener.",
-    "image": "fodmapdata_images_412.webp",
-    "lowFodmapServing": null,
-    "mediumFodmapServing": null,
-    "highFodmapServing": null
-  },
-  {
     "id": 200,
     "name": "Diet Cola",
     "slug": "diet-cola",
@@ -4440,30 +4428,6 @@
     "highFodmapServing": null
   },
   {
-    "id": 195,
-    "name": "Red wine",
-    "slug": "red-wine",
-    "category": "drinks",
-    "overallFodmapLevel": "low",
-    "description": "The FODMAP considerations for Red wine depend on its base ingredients, preparation and serving volume. Brand, fermentation, mixers and serving volume differ; check any added juice or sweetener.",
-    "image": "fodmapdata_images_195.webp",
-    "lowFodmapServing": null,
-    "mediumFodmapServing": null,
-    "highFodmapServing": null
-  },
-  {
-    "id": 511,
-    "name": "Red wine vinegar",
-    "slug": "red-wine-vinegar",
-    "category": "condiments-spreads",
-    "overallFodmapLevel": "low",
-    "description": "Check the brand and measured amount; recipes can include garlic, onion, honey, fruit or polyol sweeteners. Plain Red wine vinegar differs from sweetened or flavoured condiments.",
-    "image": "fodmapdata_images_511.webp",
-    "lowFodmapServing": null,
-    "mediumFodmapServing": null,
-    "highFodmapServing": null
-  },
-  {
     "id": 605,
     "name": "Refried beans (canned)",
     "slug": "refried-beans-canned",
@@ -4592,18 +4556,6 @@
     "description": "Some grain foods contain fructans; the ingredients and processing of Rice pasta determine what applies. Grain blend and recipe affect its FODMAP content; a gluten-free label alone does not establish it. Check the portion as prepared and inspect sauces or seasoning packets for garlic, onion or wheat.",
     "image": "fodmapdata_images_86.webp",
     "lowFodmapServing": "Up to 500g",
-    "mediumFodmapServing": null,
-    "highFodmapServing": null
-  },
-  {
-    "id": 510,
-    "name": "Rice wine vinegar",
-    "slug": "rice-wine-vinegar",
-    "category": "condiments-spreads",
-    "overallFodmapLevel": "low",
-    "description": "Check the brand and measured amount; recipes can include garlic, onion, honey, fruit or polyol sweeteners. Plain Rice wine vinegar differs from sweetened or flavoured condiments.",
-    "image": "fodmapdata_images_510.webp",
-    "lowFodmapServing": null,
     "mediumFodmapServing": null,
     "highFodmapServing": null
   },
@@ -4977,18 +4929,6 @@
     "image": "fodmapdata_images_491.webp",
     "lowFodmapServing": "One cup (155g)",
     "mediumFodmapServing": "400g",
-    "highFodmapServing": null
-  },
-  {
-    "id": 585,
-    "name": "Sparkling wine",
-    "slug": "sparkling-wine",
-    "category": "drinks",
-    "overallFodmapLevel": "low",
-    "description": "The FODMAP considerations for Sparkling wine depend on its base ingredients, preparation and serving volume. Brand, fermentation, mixers and serving volume differ; check any added juice or sweetener.",
-    "image": "fodmapdata_images_585.webp",
-    "lowFodmapServing": null,
-    "mediumFodmapServing": null,
     "highFodmapServing": null
   },
   {
@@ -5923,18 +5863,6 @@
     "overallFodmapLevel": "high",
     "description": "The FODMAP considerations for Rum depend on its base ingredients, preparation and serving volume. Brand, fermentation, mixers and serving volume differ; check any added juice or sweetener.",
     "image": "fodmapdata_images_446.webp",
-    "lowFodmapServing": null,
-    "mediumFodmapServing": null,
-    "highFodmapServing": null
-  },
-  {
-    "id": 194,
-    "name": "White wine",
-    "slug": "white-wine",
-    "category": "drinks",
-    "overallFodmapLevel": "low",
-    "description": "The FODMAP considerations for White wine depend on its base ingredients, preparation and serving volume. Brand, fermentation, mixers and serving volume differ; check any added juice or sweetener.",
-    "image": "fodmapdata_images_194.webp",
     "lowFodmapServing": null,
     "mediumFodmapServing": null,
     "highFodmapServing": null
