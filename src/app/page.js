@@ -15,9 +15,9 @@ const foods = [
   "condiments-spreads",
 ];
 export const metadata = {
-  title: "FODMAP Guide | Low FODMAP Food Guide",
+  title: "All FODMAP Food Diet",
   description:
-    "Explore a food guide with FODMAP classifications, serving-size information, and practical ingredient guidance.",
+    "A FODMAP diet, Explore a food guide with low and high FODMAP classifications, serving-size information, and practical ingredient guidance.",
   alternates: {
     canonical: "https://fodmapguide.com",
   },

@@ -26,8 +26,8 @@ export const metadata = {
   },
 
   keywords: [
-    "FODMAP food guide",
     "low FODMAP foods",
+    "FODMAP food guide",
     "FODMAP serving sizes",
     "high FODMAP foods",
     "FODMAP food list",
@@ -44,7 +44,7 @@ export const metadata = {
   openGraph: {
     title: "FODMAP Food Guide",
     description:
-      "Explore FODMAP foods, serving sizes, and food information.",
+      "A low FODMAP diet, Explore FODMAP foods, serving sizes, and food information.",
     type: "website",
     url: "https://fodmapguide.com/",
     siteName: "FODMAP Food Guide",
