@@ -131,7 +131,7 @@
 .buttonShowSideBarContainer {
     position: fixed;
     right: 14px;
-    bottom: 85px;
+    bottom: 100px;
     z-index: 40;
 
     display: flex;

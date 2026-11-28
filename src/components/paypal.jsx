@@ -15,7 +15,7 @@ export function PayPalSupport() {
 
     return (
         <p className="paypal">
-            Zero ads. If you enjoy this, buy me a coffee on PayPal:{" "}
+            This site is 100% ad-free. Support my work on PayPal:{" "}
             <button type="button" onClick={handleSupport}>
                 {copied ? "Email copied! Opening PayPal..." : email}
             </button>
