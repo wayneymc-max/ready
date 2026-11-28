@@ -2,7 +2,7 @@
 import { Geist } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
-
+import { PayPalSupport } from "@/components/paypal";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -56,7 +56,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className={geistSans.className}>
         {children}
-
+        <PayPalSupport />
         <Script
           id="adsense"
           async
@@ -64,22 +64,7 @@ export default function RootLayout({ children }) {
           crossOrigin="anonymous"
           strategy="beforeInteractive"
         />
-        <Script
-          id="monetag-inpage-push"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              (function(s) {
-                s.dataset.zone = '12375561';
-                s.src = 'https://nap5k.com/tag.min.js';
-              })(
-                document.documentElement.appendChild(
-                  document.createElement('script')
-                )
-              );
-            `,
-          }}
-        />
+
       </body>
     </html>
   );

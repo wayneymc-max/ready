@@ -26,3 +26,75 @@ a:visited {
   text-decoration: none;
 
 }
+
+.paypal {
+  position: fixed;
+  bottom: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 200;
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  width: calc(100% - 24px);
+  max-width: 540px;
+  margin: 0;
+  padding: 10px 14px;
+
+  background-color: #ffffff;
+  color: #1f2937;
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: center;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.paypal button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+
+  padding: 4px 10px;
+  background-color: #0070ba;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.paypal button:hover {
+  background-color: #005ea6;
+}
+
+.paypal button:active {
+  transform: scale(0.97);
+}
+
+/* Tablet and Desktop adjustments */
+@media (min-width: 640px) {
+  .paypal {
+    bottom: 16px;
+    width: max-content;
+    max-width: 90vw;
+    padding: 10px 18px;
+    font-size: 14px;
+    border-radius: 9999px;
+  }
+
+  .paypal button {
+    font-size: 13px;
+    padding: 5px 12px;
+  }
+}
