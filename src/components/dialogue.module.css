@@ -1,13 +1,14 @@
 .dialogueOverlay {
     position: fixed;
     inset: 0;
-    z-index: 1000;
+    z-index: 190;
     overscroll-behavior: none;
     display: flex;
     align-items: flex-end;
     justify-content: center;
     padding: 0;
     background: rgba(0, 0, 0, 0.35);
+    padding-bottom: 60px;
 }
 
 
