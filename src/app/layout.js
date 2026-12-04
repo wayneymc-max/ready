@@ -55,8 +55,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={geistSans.className}>
-        {children}
-        <PayPalSupport />
+        {/* {children} */}
         <Script
           id="adsense"
           async
