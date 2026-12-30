@@ -1,6 +1,7 @@
-
 import { Geist } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -8,21 +9,16 @@ const geistSans = Geist({
 
 export const metadata = {
   metadataBase: new URL("https://fodmapguide.com"),
-
   title: {
     default: "FODMAP Food Guide",
     template: "%s | FODMAP Food Guide",
   },
-
   description:
     "Explore FODMAP foods, serving sizes, food categories, and helpful information about low, medium, and high FODMAP foods.",
-
   applicationName: "FODMAP Food Guide",
-
   alternates: {
     canonical: "/",
   },
-
   keywords: [
     "low FODMAP foods",
     "FODMAP food guide",
@@ -32,8 +28,6 @@ export const metadata = {
     "IBS diet",
     "IBS symptoms",
   ],
-
-
   openGraph: {
     title: "FODMAP Food Guide",
     description:
@@ -49,7 +43,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className={geistSans.className}>
         {children}
-
+        <Analytics />
       </body>
     </html>
   );
